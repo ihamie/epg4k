@@ -1,12 +1,12 @@
 {
-  "generated_at": 1796212391,
+  "generated_at": 1796313399,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1324,
+  "channels_with_epg": 1320,
   "channels_with_logos": 925,
-  "epg_percent": 22.7,
+  "epg_percent": 22.6,
   "logo_percent": 15.8,
-  "net_change_epg": -23,
+  "net_change_epg": -4,
   "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
@@ -554,10 +554,10 @@
     {
       "group": "SPORTS | MLS",
       "total": 30,
-      "epg": 11,
+      "epg": 8,
       "logos": 30,
       "mapped": 0,
-      "pct": 36.7,
+      "pct": 26.7,
       "logo_pct": 100
     },
     {
@@ -743,10 +743,10 @@
     {
       "group": "FILIPINO",
       "total": 11,
-      "epg": 2,
+      "epg": 1,
       "logos": 0,
       "mapped": 2,
-      "pct": 18.2,
+      "pct": 9.1,
       "logo_pct": 0
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 28,
+      "programmes": 30,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 108,
+      "programmes": 124,
       "error": null
     },
     {
@@ -815,7 +815,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 11,
+      "programmes": 8,
       "error": null
     },
     {
@@ -823,7 +823,7 @@
       "channels": 20,
       "matched": 17,
       "logos": 20,
-      "programmes": 34,
+      "programmes": 19,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 97,
+      "programmes": 82,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 56,
+      "programmes": 66,
       "error": null
     },
     {
@@ -871,7 +871,7 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 46,
+      "programmes": 54,
       "error": null
     }
   ],
