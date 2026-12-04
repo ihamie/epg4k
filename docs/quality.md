@@ -1,16 +1,16 @@
 # EPG quality report
 
-**Generated:** 2026-12-03 15:56 UTC
+**Generated:** 2026-12-04 21:31 UTC
 
 | Metric | Current |
 |---|---:|
 | Playlist channels | 5,841 |
 | Distinct XMLTV IDs | 5,800 |
-| Channels with guide listings | 1,320 (22.6%) |
+| Channels with guide listings | 1,346 (23%) |
 | Channels with logos | 925 (15.8%) |
 | Reused IDs / potential aliases | 37 groups |
 | Conflicting source-ID groups for review | 0 |
-| Source refresh errors | 3 |
+| Source refresh errors | 4 |
 | Source index errors | 3 |
 
 ## Largest potential coverage opportunities
@@ -29,7 +29,6 @@ Low coverage does not imply a usable public EPG exists; 24/7 loops, generic even
 | SPORTS   NCAAB NCAAF | 100 | 0 (0%) | 0 (0%) |
 | BANGLA/BENGALI | 97 | 16 (16.5%) | 3 (3.1%) |
 | SPORTS | 139 | 60 (43.2%) | 74 (53.2%) |
-| SPORTS   EPL EFL | 106 | 40 (37.7%) | 90 (84.9%) |
 | SPANISH | 72 | 10 (13.9%) | 1 (1.4%) |
 | URDU | 62 | 2 (3.2%) | 13 (21%) |
 | ENGLISH PREMIUM MOVIES | 117 | 61 (52.1%) | 66 (56.4%) |
@@ -37,23 +36,24 @@ Low coverage does not imply a usable public EPG exists; 24/7 loops, generic even
 | HINDI PREMIUM MOVIES | 72 | 20 (27.8%) | 17 (23.6%) |
 | PUNJABI PREMIUM MOVIES | 44 | 3 (6.8%) | 3 (6.8%) |
 | CHINESE | 46 | 8 (17.4%) | 0 (0%) |
+| HINDI RELIGIOUS | 51 | 14 (27.5%) | 2 (3.9%) |
 
 ## Team sports
 
 | League | Team channels | Matched | Logos | Programmes | Source health |
 |---|---:|---:|---:|---:|---|
-| NBA | 30 | 30 | 30 | 58 | OK |
-| NFL | 32 | 32 | 32 | 30 | OK |
-| NHL | 32 | 32 | 32 | 124 | OK |
+| NBA | 30 | 30 | 30 | 52 | OK |
+| NFL | 32 | 32 | 32 | 28 | OK |
+| NHL | 32 | 32 | 32 | 116 | OK |
 | MLB | 30 | 30 | 30 | 0 | OK |
 | MLS | 30 | 30 | 30 | 8 | OK |
-| EPL | 20 | 17 | 20 | 19 | OK |
-| EFL | 24 | 18 | 24 | 36 | OK |
-| EFL1 | 24 | 17 | 24 | 1 | OK |
-| EFL2 | 24 | 18 | 22 | 4 | OK |
-| AHL | 32 | 31 | 31 | 82 | OK |
-| OHL | 20 | 20 | 20 | 66 | OK |
-| QMJHL | 19 | 18 | 18 | 54 | OK |
+| EPL | 20 | 17 | 20 | 24 | OK |
+| EFL | 24 | 18 | 24 | 53 | OK |
+| EFL1 | 24 | 17 | 24 | 18 | OK |
+| EFL2 | 24 | 18 | 22 | 22 | OK |
+| AHL | 32 | 31 | 31 | 109 | OK |
+| OHL | 20 | 20 | 20 | 74 | OK |
+| QMJHL | 19 | 18 | 18 | 70 | OK |
 
 ## Duplicated XMLTV IDs requiring review
 
@@ -101,6 +101,7 @@ Many shared IDs are intentional channel aliases. **Do not change an ID solely be
 
 ## Data-source errors
 
+- EPG PH2: Source has no current programmes
 - EPG PK1: Source HTTP 404
 - EPG SA1: Source HTTP 404
 - EPG VOA1: Source HTTP 404
