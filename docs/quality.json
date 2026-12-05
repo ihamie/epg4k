@@ -1,12 +1,12 @@
 {
-  "generated_at": 1796419895,
+  "generated_at": 1796505648,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1346,
+  "channels_with_epg": 1350,
   "channels_with_logos": 925,
-  "epg_percent": 23,
+  "epg_percent": 23.1,
   "logo_percent": 15.8,
-  "net_change_epg": 26,
+  "net_change_epg": 4,
   "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
@@ -383,10 +383,10 @@
     {
       "group": "ITALIAN",
       "total": 49,
-      "epg": 33,
+      "epg": 34,
       "logos": 37,
       "mapped": 34,
-      "pct": 67.3,
+      "pct": 69.4,
       "logo_pct": 75.5
     },
     {
@@ -419,10 +419,10 @@
     {
       "group": "SPORTS | NBA",
       "total": 40,
-      "epg": 30,
+      "epg": 28,
       "logos": 30,
       "mapped": 0,
-      "pct": 75,
+      "pct": 70,
       "logo_pct": 75
     },
     {
@@ -509,10 +509,10 @@
     {
       "group": "SPORTS | NFL",
       "total": 33,
-      "epg": 26,
+      "epg": 31,
       "logos": 33,
       "mapped": 0,
-      "pct": 78.8,
+      "pct": 93.9,
       "logo_pct": 100
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 52,
+      "programmes": 68,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 28,
+      "programmes": 48,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 116,
+      "programmes": 124,
       "error": null
     },
     {
@@ -831,7 +831,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 24,
-      "programmes": 53,
+      "programmes": 37,
       "error": null
     },
     {
@@ -839,7 +839,7 @@
       "channels": 24,
       "matched": 17,
       "logos": 24,
-      "programmes": 18,
+      "programmes": 17,
       "error": null
     },
     {
@@ -847,7 +847,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 22,
-      "programmes": 22,
+      "programmes": 18,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 109,
+      "programmes": 125,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 74,
+      "programmes": 80,
       "error": null
     },
     {
