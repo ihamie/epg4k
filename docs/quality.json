@@ -1,12 +1,12 @@
 {
-  "generated_at": 1796698952,
+  "generated_at": 1796775014,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1348,
+  "channels_with_epg": 1345,
   "channels_with_logos": 925,
-  "epg_percent": 23.1,
+  "epg_percent": 23,
   "logo_percent": 15.8,
-  "net_change_epg": 0,
+  "net_change_epg": -3,
   "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
@@ -104,10 +104,10 @@
     {
       "group": "AFRICAN",
       "total": 137,
-      "epg": 20,
+      "epg": 18,
       "logos": 0,
       "mapped": 22,
-      "pct": 14.6,
+      "pct": 13.1,
       "logo_pct": 0
     },
     {
@@ -509,10 +509,10 @@
     {
       "group": "SPORTS | NFL",
       "total": 33,
-      "epg": 31,
+      "epg": 30,
       "logos": 33,
       "mapped": 0,
-      "pct": 93.9,
+      "pct": 90.9,
       "logo_pct": 100
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 88,
+      "programmes": 94,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 32,
+      "programmes": 30,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 124,
+      "programmes": 122,
       "error": null
     },
     {
@@ -831,7 +831,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 24,
-      "programmes": 36,
+      "programmes": 24,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 97,
+      "programmes": 105,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 58,
+      "programmes": 64,
       "error": null
     },
     {
@@ -871,7 +871,7 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 42,
+      "programmes": 50,
       "error": null
     }
   ],

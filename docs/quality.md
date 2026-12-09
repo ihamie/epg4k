@@ -1,12 +1,12 @@
 # EPG quality report
 
-**Generated:** 2026-12-08 03:02 UTC
+**Generated:** 2026-12-09 00:10 UTC
 
 | Metric | Current |
 |---|---:|
 | Playlist channels | 5,841 |
 | Distinct XMLTV IDs | 5,800 |
-| Channels with guide listings | 1,348 (23.1%) |
+| Channels with guide listings | 1,345 (23%) |
 | Channels with logos | 925 (15.8%) |
 | Reused IDs / potential aliases | 37 groups |
 | Conflicting source-ID groups for review | 0 |
@@ -21,7 +21,7 @@ Low coverage does not imply a usable public EPG exists; 24/7 loops, generic even
 |---|---:|---:|---:|
 | LATINO | 220 | 4 (1.8%) | 0 (0%) |
 | PERSIAN | 120 | 0 (0%) | 0 (0%) |
-| AFRICAN | 137 | 20 (14.6%) | 0 (0%) |
+| AFRICAN | 137 | 18 (13.1%) | 0 (0%) |
 | GREEK | 173 | 57 (32.9%) | 0 (0%) |
 | CARIBBEAN | 122 | 6 (4.9%) | 0 (0%) |
 | PUNJABI | 126 | 15 (11.9%) | 8 (6.3%) |
@@ -42,18 +42,18 @@ Low coverage does not imply a usable public EPG exists; 24/7 loops, generic even
 
 | League | Team channels | Matched | Logos | Programmes | Source health |
 |---|---:|---:|---:|---:|---|
-| NBA | 30 | 30 | 30 | 88 | OK |
-| NFL | 32 | 32 | 32 | 32 | OK |
-| NHL | 32 | 32 | 32 | 124 | OK |
+| NBA | 30 | 30 | 30 | 94 | OK |
+| NFL | 32 | 32 | 32 | 30 | OK |
+| NHL | 32 | 32 | 32 | 122 | OK |
 | MLB | 30 | 30 | 30 | 0 | OK |
 | MLS | 30 | 30 | 30 | 4 | OK |
 | EPL | 20 | 17 | 20 | 17 | OK |
-| EFL | 24 | 18 | 24 | 36 | OK |
+| EFL | 24 | 18 | 24 | 24 | OK |
 | EFL1 | 24 | 17 | 24 | 20 | OK |
 | EFL2 | 24 | 18 | 22 | 19 | OK |
-| AHL | 32 | 31 | 31 | 97 | OK |
-| OHL | 20 | 20 | 20 | 58 | OK |
-| QMJHL | 19 | 18 | 18 | 42 | OK |
+| AHL | 32 | 31 | 31 | 105 | OK |
+| OHL | 20 | 20 | 20 | 64 | OK |
+| QMJHL | 19 | 18 | 18 | 50 | OK |
 
 ## Duplicated XMLTV IDs requiring review
 
