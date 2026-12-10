@@ -1,12 +1,12 @@
 {
-  "generated_at": 1796775014,
+  "generated_at": 1796876281,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1345,
+  "channels_with_epg": 1347,
   "channels_with_logos": 925,
-  "epg_percent": 23,
+  "epg_percent": 23.1,
   "logo_percent": 15.8,
-  "net_change_epg": -3,
+  "net_change_epg": 2,
   "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
@@ -104,10 +104,10 @@
     {
       "group": "AFRICAN",
       "total": 137,
-      "epg": 18,
+      "epg": 20,
       "logos": 0,
       "mapped": 22,
-      "pct": 13.1,
+      "pct": 14.6,
       "logo_pct": 0
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 94,
+      "programmes": 114,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 30,
+      "programmes": 32,
       "error": null
     },
     {
@@ -831,7 +831,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 24,
-      "programmes": 24,
+      "programmes": 18,
       "error": null
     },
     {
@@ -847,7 +847,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 22,
-      "programmes": 19,
+      "programmes": 21,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 105,
+      "programmes": 98,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 64,
+      "programmes": 62,
       "error": null
     },
     {
@@ -871,15 +871,11 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 50,
+      "programmes": 54,
       "error": null
     }
   ],
   "source_failures": [
-    {
-      "id": "NG1",
-      "error": "Incomplete XMLTV source"
-    },
     {
       "id": "PH2",
       "error": "Source has no current programmes"
