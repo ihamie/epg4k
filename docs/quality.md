@@ -1,6 +1,6 @@
 # EPG quality report
 
-**Generated:** 2026-12-10 04:18 UTC
+**Generated:** 2026-12-11 06:40 UTC
 
 | Metric | Current |
 |---|---:|
@@ -10,7 +10,7 @@
 | Channels with logos | 925 (15.8%) |
 | Reused IDs / potential aliases | 37 groups |
 | Conflicting source-ID groups for review | 0 |
-| Source refresh errors | 4 |
+| Source refresh errors | 3 |
 | Source index errors | 3 |
 
 ## Largest potential coverage opportunities
@@ -42,18 +42,18 @@ Low coverage does not imply a usable public EPG exists; 24/7 loops, generic even
 
 | League | Team channels | Matched | Logos | Programmes | Source health |
 |---|---:|---:|---:|---:|---|
-| NBA | 30 | 30 | 30 | 114 | OK |
-| NFL | 32 | 32 | 32 | 32 | OK |
-| NHL | 32 | 32 | 32 | 122 | OK |
+| NBA | 30 | 30 | 30 | 112 | OK |
+| NFL | 32 | 32 | 32 | 30 | OK |
+| NHL | 32 | 32 | 32 | 114 | OK |
 | MLB | 30 | 30 | 30 | 0 | OK |
 | MLS | 30 | 30 | 30 | 4 | OK |
 | EPL | 20 | 17 | 20 | 17 | OK |
-| EFL | 24 | 18 | 24 | 18 | OK |
-| EFL1 | 24 | 17 | 24 | 20 | OK |
+| EFL | 24 | 18 | 24 | 20 | OK |
+| EFL1 | 24 | 17 | 24 | 21 | OK |
 | EFL2 | 24 | 18 | 22 | 21 | OK |
-| AHL | 32 | 31 | 31 | 98 | OK |
-| OHL | 20 | 20 | 20 | 62 | OK |
-| QMJHL | 19 | 18 | 18 | 54 | OK |
+| AHL | 32 | 31 | 31 | 112 | OK |
+| OHL | 20 | 20 | 20 | 66 | OK |
+| QMJHL | 19 | 18 | 18 | 64 | OK |
 
 ## Duplicated XMLTV IDs requiring review
 
@@ -101,7 +101,6 @@ Many shared IDs are intentional channel aliases. **Do not change an ID solely be
 
 ## Data-source errors
 
-- EPG PH2: Source has no current programmes
 - EPG PK1: Source HTTP 404
 - EPG SA1: Source HTTP 404
 - EPG VOA1: Source HTTP 404
