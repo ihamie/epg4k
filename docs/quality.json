@@ -1,13 +1,13 @@
 {
-  "generated_at": 1796971239,
+  "generated_at": 1797057433,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
   "channels_with_epg": 1347,
-  "channels_with_logos": 925,
+  "channels_with_logos": 924,
   "epg_percent": 23.1,
   "logo_percent": 15.8,
   "net_change_epg": 0,
-  "net_change_logos": 0,
+  "net_change_logos": -1,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
   "groups": [
@@ -141,10 +141,10 @@
       "group": "ENGLISH PREMIUM MOVIES",
       "total": 117,
       "epg": 61,
-      "logos": 66,
+      "logos": 65,
       "mapped": 60,
       "pct": 52.1,
-      "logo_pct": 56.4
+      "logo_pct": 55.6
     },
     {
       "group": "SPORTS | EPL EFL",
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 112,
+      "programmes": 118,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 30,
+      "programmes": 34,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 114,
+      "programmes": 124,
       "error": null
     },
     {
@@ -823,7 +823,7 @@
       "channels": 20,
       "matched": 17,
       "logos": 20,
-      "programmes": 17,
+      "programmes": 25,
       "error": null
     },
     {
@@ -831,7 +831,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 24,
-      "programmes": 20,
+      "programmes": 35,
       "error": null
     },
     {
@@ -839,7 +839,7 @@
       "channels": 24,
       "matched": 17,
       "logos": 24,
-      "programmes": 21,
+      "programmes": 37,
       "error": null
     },
     {
@@ -847,7 +847,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 22,
-      "programmes": 21,
+      "programmes": 35,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 112,
+      "programmes": 118,
       "error": null
     },
     {
@@ -871,7 +871,7 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 64,
+      "programmes": 54,
       "error": null
     }
   ],
