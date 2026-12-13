@@ -1,16 +1,16 @@
 # EPG quality report
 
-**Generated:** 2026-12-12 06:37 UTC
+**Generated:** 2026-12-13 05:16 UTC
 
 | Metric | Current |
 |---|---:|
 | Playlist channels | 5,841 |
 | Distinct XMLTV IDs | 5,800 |
-| Channels with guide listings | 1,347 (23.1%) |
+| Channels with guide listings | 1,345 (23%) |
 | Channels with logos | 924 (15.8%) |
 | Reused IDs / potential aliases | 37 groups |
 | Conflicting source-ID groups for review | 0 |
-| Source refresh errors | 3 |
+| Source refresh errors | 4 |
 | Source index errors | 3 |
 
 ## Largest potential coverage opportunities
@@ -36,24 +36,24 @@ Low coverage does not imply a usable public EPG exists; 24/7 loops, generic even
 | HINDI PREMIUM MOVIES | 72 | 20 (27.8%) | 17 (23.6%) |
 | PUNJABI PREMIUM MOVIES | 44 | 3 (6.8%) | 3 (6.8%) |
 | CHINESE | 46 | 8 (17.4%) | 0 (0%) |
-| HINDI RELIGIOUS | 51 | 14 (27.5%) | 2 (3.9%) |
+| SPORTS   EPL EFL | 106 | 69 (65.1%) | 90 (84.9%) |
 
 ## Team sports
 
 | League | Team channels | Matched | Logos | Programmes | Source health |
 |---|---:|---:|---:|---:|---|
-| NBA | 30 | 30 | 30 | 118 | OK |
-| NFL | 32 | 32 | 32 | 34 | OK |
-| NHL | 32 | 32 | 32 | 124 | OK |
+| NBA | 30 | 30 | 30 | 124 | OK |
+| NFL | 32 | 32 | 32 | 58 | OK |
+| NHL | 32 | 32 | 32 | 120 | OK |
 | MLB | 30 | 30 | 30 | 0 | OK |
-| MLS | 30 | 30 | 30 | 4 | OK |
+| MLS | 30 | 30 | 30 | 2 | OK |
 | EPL | 20 | 17 | 20 | 25 | OK |
-| EFL | 24 | 18 | 24 | 35 | OK |
-| EFL1 | 24 | 17 | 24 | 37 | OK |
-| EFL2 | 24 | 18 | 22 | 35 | OK |
-| AHL | 32 | 31 | 31 | 118 | OK |
-| OHL | 20 | 20 | 20 | 66 | OK |
-| QMJHL | 19 | 18 | 18 | 54 | OK |
+| EFL | 24 | 18 | 24 | 19 | OK |
+| EFL1 | 24 | 17 | 24 | 20 | OK |
+| EFL2 | 24 | 18 | 22 | 19 | OK |
+| AHL | 32 | 31 | 31 | 104 | OK |
+| OHL | 20 | 20 | 20 | 60 | OK |
+| QMJHL | 19 | 18 | 18 | 46 | OK |
 
 ## Duplicated XMLTV IDs requiring review
 
@@ -101,6 +101,7 @@ Many shared IDs are intentional channel aliases. **Do not change an ID solely be
 
 ## Data-source errors
 
+- EPG PH2: Source has no current programmes
 - EPG PK1: Source HTTP 404
 - EPG SA1: Source HTTP 404
 - EPG VOA1: Source HTTP 404

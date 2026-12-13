@@ -1,15 +1,15 @@
 {
-  "generated_at": 1797057427,
+  "generated_at": 1797139005,
   "channels": 5841,
   "mapped_channels": 1124,
-  "covered_channels": 1347,
+  "covered_channels": 1345,
   "channels_with_logos": 924,
-  "nba_programmes": 118,
+  "nba_programmes": 124,
   "nba_channels_with_programmes": 30,
-  "sports_programmes": 650,
+  "sports_programmes": 597,
   "sports_channels_with_programmes": 233,
-  "programmes": 98376,
-  "bytes": 5095482,
-  "source_errors": 3,
+  "programmes": 89812,
+  "bytes": 4634404,
+  "source_errors": 4,
   "result": "published"
 }

@@ -1,13 +1,13 @@
 {
-  "generated_at": 1797057433,
+  "generated_at": 1797139016,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1347,
+  "channels_with_epg": 1345,
   "channels_with_logos": 924,
-  "epg_percent": 23.1,
+  "epg_percent": 23,
   "logo_percent": 15.8,
-  "net_change_epg": 0,
-  "net_change_logos": -1,
+  "net_change_epg": -2,
+  "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
   "groups": [
@@ -149,10 +149,10 @@
     {
       "group": "SPORTS | EPL EFL",
       "total": 106,
-      "epg": 70,
+      "epg": 69,
       "logos": 90,
       "mapped": 0,
-      "pct": 66,
+      "pct": 65.1,
       "logo_pct": 84.9
     },
     {
@@ -509,10 +509,10 @@
     {
       "group": "SPORTS | NFL",
       "total": 33,
-      "epg": 28,
+      "epg": 31,
       "logos": 33,
       "mapped": 0,
-      "pct": 84.8,
+      "pct": 93.9,
       "logo_pct": 100
     },
     {
@@ -554,10 +554,10 @@
     {
       "group": "SPORTS | MLS",
       "total": 30,
-      "epg": 4,
+      "epg": 2,
       "logos": 30,
       "mapped": 0,
-      "pct": 13.3,
+      "pct": 6.7,
       "logo_pct": 100
     },
     {
@@ -743,10 +743,10 @@
     {
       "group": "FILIPINO",
       "total": 11,
-      "epg": 2,
+      "epg": 0,
       "logos": 0,
       "mapped": 2,
-      "pct": 18.2,
+      "pct": 0,
       "logo_pct": 0
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 118,
+      "programmes": 124,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 34,
+      "programmes": 58,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 124,
+      "programmes": 120,
       "error": null
     },
     {
@@ -815,7 +815,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 4,
+      "programmes": 2,
       "error": null
     },
     {
@@ -831,7 +831,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 24,
-      "programmes": 35,
+      "programmes": 19,
       "error": null
     },
     {
@@ -839,7 +839,7 @@
       "channels": 24,
       "matched": 17,
       "logos": 24,
-      "programmes": 37,
+      "programmes": 20,
       "error": null
     },
     {
@@ -847,7 +847,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 22,
-      "programmes": 35,
+      "programmes": 19,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 118,
+      "programmes": 104,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 66,
+      "programmes": 60,
       "error": null
     },
     {
@@ -871,11 +871,15 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 54,
+      "programmes": 46,
       "error": null
     }
   ],
   "source_failures": [
+    {
+      "id": "PH2",
+      "error": "Source has no current programmes"
+    },
     {
       "id": "PK1",
       "error": "Source HTTP 404"
