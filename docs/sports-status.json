@@ -1,11 +1,11 @@
 {
-  "generated_at": 1797222483,
+  "generated_at": 1797331977,
   "source": "nba.com",
   "team_channels": 30,
-  "programmes": 535,
+  "programmes": 526,
   "channels_with_games": 235,
   "team_logos": 313,
-  "nba_programmes": 132,
+  "nba_programmes": 114,
   "leagues": [
     {
       "league": "NBA",
@@ -22,7 +22,7 @@
       "team_channels": 32,
       "matched_teams": 32,
       "with_logos": 32,
-      "programmes": 36,
+      "programmes": 32,
       "source": "espn",
       "error": null,
       "unmatched_channels": []
@@ -32,7 +32,7 @@
       "team_channels": 32,
       "matched_teams": 32,
       "with_logos": 32,
-      "programmes": 118,
+      "programmes": 130,
       "source": "espn",
       "error": null,
       "unmatched_channels": []
@@ -63,7 +63,7 @@
       "team_channels": 20,
       "matched_teams": 17,
       "with_logos": 20,
-      "programmes": 18,
+      "programmes": 17,
       "source": "espn",
       "error": null,
       "unmatched_channels": [
@@ -144,7 +144,7 @@
       "team_channels": 24,
       "matched_teams": 17,
       "with_logos": 24,
-      "programmes": 20,
+      "programmes": 22,
       "source": "espn",
       "error": null,
       "unmatched_channels": [
@@ -317,7 +317,7 @@
     }
   ],
   "cache": {
-    "fresh": 535,
+    "fresh": 526,
     "reused": 0,
     "rejected": 0,
     "failed_leagues": []

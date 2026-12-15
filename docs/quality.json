@@ -1,8 +1,8 @@
 {
-  "generated_at": 1797222483,
+  "generated_at": 1797331977,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1347,
+  "channels_with_epg": 1349,
   "channels_with_logos": 924,
   "epg_percent": 23.1,
   "logo_percent": 15.8,
@@ -743,10 +743,10 @@
     {
       "group": "FILIPINO",
       "total": 11,
-      "epg": 0,
+      "epg": 2,
       "logos": 0,
       "mapped": 2,
-      "pct": 0,
+      "pct": 18.2,
       "logo_pct": 0
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 132,
+      "programmes": 114,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 36,
+      "programmes": 32,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 118,
+      "programmes": 130,
       "error": null
     },
     {
@@ -823,7 +823,7 @@
       "channels": 20,
       "matched": 17,
       "logos": 20,
-      "programmes": 18,
+      "programmes": 17,
       "error": null
     },
     {
@@ -839,7 +839,7 @@
       "channels": 24,
       "matched": 17,
       "logos": 24,
-      "programmes": 20,
+      "programmes": 22,
       "error": null
     },
     {
@@ -876,10 +876,6 @@
     }
   ],
   "source_failures": [
-    {
-      "id": "PH2",
-      "error": "Source has no current programmes"
-    },
     {
       "id": "PK1",
       "error": "Source HTTP 404"
