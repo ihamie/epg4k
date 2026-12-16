@@ -1,11 +1,11 @@
 {
-  "generated_at": 1797403161,
+  "generated_at": 1797457755,
   "source": "nba.com",
   "team_channels": 30,
-  "programmes": 519,
+  "programmes": 511,
   "channels_with_games": 235,
   "team_logos": 313,
-  "nba_programmes": 142,
+  "nba_programmes": 140,
   "leagues": [
     {
       "league": "NBA",
@@ -235,7 +235,7 @@
       "channels": 32,
       "matched": 31,
       "with_logos": 31,
-      "programmes": 83,
+      "programmes": 79,
       "error": null,
       "unmatched_channels": [
         "AHL | BRIDGEPORT ISLANDERS"
@@ -289,7 +289,7 @@
       "channels": 19,
       "matched": 18,
       "with_logos": 18,
-      "programmes": 34,
+      "programmes": 32,
       "error": null,
       "unmatched_channels": [
         "QMJHL | ACADIE-BATHURST TITAN"
@@ -317,7 +317,7 @@
     }
   ],
   "cache": {
-    "fresh": 519,
+    "fresh": 511,
     "reused": 0,
     "rejected": 0,
     "failed_leagues": []

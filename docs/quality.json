@@ -1,12 +1,12 @@
 {
-  "generated_at": 1797403161,
+  "generated_at": 1797457755,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1349,
+  "channels_with_epg": 1347,
   "channels_with_logos": 924,
   "epg_percent": 23.1,
   "logo_percent": 15.8,
-  "net_change_epg": 0,
+  "net_change_epg": -2,
   "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
@@ -743,10 +743,10 @@
     {
       "group": "FILIPINO",
       "total": 11,
-      "epg": 2,
+      "epg": 0,
       "logos": 0,
       "mapped": 2,
-      "pct": 18.2,
+      "pct": 0,
       "logo_pct": 0
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 142,
+      "programmes": 140,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 83,
+      "programmes": 79,
       "error": null
     },
     {
@@ -871,7 +871,7 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 34,
+      "programmes": 32,
       "error": null
     }
   ],
@@ -879,6 +879,10 @@
     {
       "id": "NG1",
       "error": "Incomplete XMLTV source"
+    },
+    {
+      "id": "PH2",
+      "error": "Source has no current programmes"
     },
     {
       "id": "PK1",
