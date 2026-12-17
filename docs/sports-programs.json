@@ -1,616 +1,6 @@
 {
-  "generated_at": 1797457755,
+  "generated_at": 1797532224,
   "programs": [
-    {
-      "channel": "stalker.7535",
-      "start": 1797462000,
-      "stop": 1797472800,
-      "title": "Newfoundland, Regiment @ Cape Breton, Eagles",
-      "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "QMJHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7542",
-      "start": 1797462000,
-      "stop": 1797472800,
-      "title": "Newfoundland, Regiment @ Cape Breton, Eagles",
-      "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "QMJHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6166",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Washington Wizards @ Boston Celtics",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6168",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Los Angeles Clippers @ Charlotte Hornets",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6170",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Cleveland Cavaliers @ Orlando Magic",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6173",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Phoenix Suns @ Detroit Pistons",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6174",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Golden State Warriors @ Indiana Pacers",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6176",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Golden State Warriors @ Indiana Pacers",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6178",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Los Angeles Clippers @ Charlotte Hornets",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6186",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Cleveland Cavaliers @ Orlando Magic",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6188",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Phoenix Suns @ Detroit Pistons",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6194",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Washington Wizards @ Boston Celtics",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7482",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Laval Rocket @ Belleville Senators",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7495",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Laval Rocket @ Belleville Senators",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7516",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Flint Firebirds @ Owen Sound Attack",
-      "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "OHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7525",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Flint Firebirds @ Owen Sound Attack",
-      "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "OHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7534",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Gatineau, Olympiques @ Blainville-Boisbriand, Armada",
-      "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "QMJHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7537",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Québec, Remparts @ Chicoutimi, Saguenéens",
-      "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "QMJHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7539",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Gatineau, Olympiques @ Blainville-Boisbriand, Armada",
-      "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "QMJHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7543",
-      "start": 1797465600,
-      "stop": 1797476400,
-      "title": "Québec, Remparts @ Chicoutimi, Saguenéens",
-      "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "QMJHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7500",
-      "start": 1797465900,
-      "stop": 1797476700,
-      "title": "Providence Bruins @ Springfield Thunderbirds",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7501",
-      "start": 1797465900,
-      "stop": 1797476700,
-      "title": "Syracuse Crunch @ Rochester Americans",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7505",
-      "start": 1797465900,
-      "stop": 1797476700,
-      "title": "Providence Bruins @ Springfield Thunderbirds",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7506",
-      "start": 1797465900,
-      "stop": 1797476700,
-      "title": "Syracuse Crunch @ Rochester Americans",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7517",
-      "start": 1797465900,
-      "stop": 1797476700,
-      "title": "Guelph Storm @ Sudbury Wolves",
-      "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "OHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7527",
-      "start": 1797465900,
-      "stop": 1797476700,
-      "title": "Saginaw Spirit @ Sarnia Sting",
-      "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "OHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7528",
-      "start": 1797465900,
-      "stop": 1797476700,
-      "title": "Saginaw Spirit @ Sarnia Sting",
-      "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "OHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7530",
-      "start": 1797465900,
-      "stop": 1797476700,
-      "title": "Guelph Storm @ Sudbury Wolves",
-      "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "OHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6119",
-      "start": 1797467400,
-      "stop": 1797478200,
-      "title": "New York Rangers @ Philadelphia Flyers",
-      "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
-      "category": "Sports / Hockey",
-      "league": "NHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6121",
-      "start": 1797467400,
-      "stop": 1797478200,
-      "title": "New York Rangers @ Philadelphia Flyers",
-      "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
-      "category": "Sports / Hockey",
-      "league": "NHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6167",
-      "start": 1797467400,
-      "stop": 1797478200,
-      "title": "Dallas Mavericks @ Brooklyn Nets",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6171",
-      "start": 1797467400,
-      "stop": 1797478200,
-      "title": "Dallas Mavericks @ Brooklyn Nets",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6191",
-      "start": 1797467400,
-      "stop": 1797478200,
-      "title": "San Antonio Spurs @ Toronto Raptors",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6192",
-      "start": 1797467400,
-      "stop": 1797478200,
-      "title": "San Antonio Spurs @ Toronto Raptors",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6169",
-      "start": 1797469200,
-      "stop": 1797480000,
-      "title": "Utah Jazz @ Chicago Bulls",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6179",
-      "start": 1797469200,
-      "stop": 1797480000,
-      "title": "Miami Heat @ Memphis Grizzlies",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6180",
-      "start": 1797469200,
-      "stop": 1797480000,
-      "title": "Miami Heat @ Memphis Grizzlies",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6183",
-      "start": 1797469200,
-      "stop": 1797480000,
-      "title": "New York Knicks @ New Orleans Pelicans",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6184",
-      "start": 1797469200,
-      "stop": 1797480000,
-      "title": "New York Knicks @ New Orleans Pelicans",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6185",
-      "start": 1797469200,
-      "stop": 1797480000,
-      "title": "Sacramento Kings @ Oklahoma City Thunder",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6190",
-      "start": 1797469200,
-      "stop": 1797480000,
-      "title": "Sacramento Kings @ Oklahoma City Thunder",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6193",
-      "start": 1797469200,
-      "stop": 1797480000,
-      "title": "Utah Jazz @ Chicago Bulls",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6175",
-      "start": 1797471000,
-      "stop": 1797481800,
-      "title": "Milwaukee Bucks @ Houston Rockets",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6181",
-      "start": 1797471000,
-      "stop": 1797481800,
-      "title": "Milwaukee Bucks @ Houston Rockets",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7499",
-      "start": 1797471000,
-      "stop": 1797481800,
-      "title": "Ontario Reign @ Tucson Roadrunners",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7509",
-      "start": 1797471000,
-      "stop": 1797481800,
-      "title": "Ontario Reign @ Tucson Roadrunners",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6101",
-      "start": 1797472800,
-      "stop": 1797483600,
-      "title": "Vancouver Canucks @ Anaheim Ducks",
-      "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
-      "category": "Sports / Hockey",
-      "league": "NHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6107",
-      "start": 1797472800,
-      "stop": 1797483600,
-      "title": "New York Islanders @ Colorado Avalanche",
-      "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
-      "category": "Sports / Hockey",
-      "league": "NHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6118",
-      "start": 1797472800,
-      "stop": 1797483600,
-      "title": "New York Islanders @ Colorado Avalanche",
-      "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
-      "category": "Sports / Hockey",
-      "league": "NHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6129",
-      "start": 1797472800,
-      "stop": 1797483600,
-      "title": "Vancouver Canucks @ Anaheim Ducks",
-      "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
-      "category": "Sports / Hockey",
-      "league": "NHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7480",
-      "start": 1797472800,
-      "stop": 1797483600,
-      "title": "Hamilton Hammers @ Abbotsford Canucks",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7489",
-      "start": 1797473100,
-      "stop": 1797483900,
-      "title": "San Diego Gulls @ Colorado Eagles",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7503",
-      "start": 1797473100,
-      "stop": 1797483900,
-      "title": "San Diego Gulls @ Colorado Eagles",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6177",
-      "start": 1797474600,
-      "stop": 1797485400,
-      "title": "Los Angeles Lakers @ Minnesota Timberwolves",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6182",
-      "start": 1797474600,
-      "stop": 1797485400,
-      "title": "Los Angeles Lakers @ Minnesota Timberwolves",
-      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
-      "category": "Sports / Basketball",
-      "league": "NBA",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7481",
-      "start": 1797475200,
-      "stop": 1797486000,
-      "title": "Henderson Silver Knights @ Bakersfield Condors",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7492",
-      "start": 1797475200,
-      "stop": 1797486000,
-      "title": "Henderson Silver Knights @ Bakersfield Condors",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6123",
-      "start": 1797476400,
-      "stop": 1797487200,
-      "title": "San Jose Sharks @ Vegas Golden Knights",
-      "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
-      "category": "Sports / Hockey",
-      "league": "NHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.6130",
-      "start": 1797476400,
-      "stop": 1797487200,
-      "title": "San Jose Sharks @ Vegas Golden Knights",
-      "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
-      "category": "Sports / Hockey",
-      "league": "NHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7488",
-      "start": 1797476400,
-      "stop": 1797487200,
-      "title": "San Jose Barracuda @ Coachella Valley Firebirds",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
-    {
-      "channel": "stalker.7504",
-      "start": 1797476400,
-      "stop": 1797487200,
-      "title": "San Jose Barracuda @ Coachella Valley Firebirds",
-      "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
-      "category": "Sports / Hockey",
-      "league": "AHL",
-      "verified_at": 1797457746
-    },
     {
       "channel": "stalker.7871",
       "start": 1797537600,
@@ -619,7 +9,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7880",
@@ -629,7 +19,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7540",
@@ -639,7 +29,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7541",
@@ -649,7 +39,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6102",
@@ -659,7 +49,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6104",
@@ -669,7 +59,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6108",
@@ -679,7 +69,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6110",
@@ -689,7 +79,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6113",
@@ -699,7 +89,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6122",
@@ -709,7 +99,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6124",
@@ -719,7 +109,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6125",
@@ -729,7 +119,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6126",
@@ -739,7 +129,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6131",
@@ -749,7 +139,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6171",
@@ -759,7 +149,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6176",
@@ -769,7 +159,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6187",
@@ -779,7 +169,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6189",
@@ -789,7 +179,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7512",
@@ -799,7 +189,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7513",
@@ -809,7 +199,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7517",
@@ -819,7 +209,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7522",
@@ -829,7 +219,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7533",
@@ -839,7 +229,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7538",
@@ -849,7 +239,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7544",
@@ -859,7 +249,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7545",
@@ -869,7 +259,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7547",
@@ -879,7 +269,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7549",
@@ -889,7 +279,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7521",
@@ -899,7 +289,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7526",
@@ -909,7 +299,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7527",
@@ -919,7 +309,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7529",
@@ -929,7 +319,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6117",
@@ -939,7 +329,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6127",
@@ -949,7 +339,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6109",
@@ -959,7 +349,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6111",
@@ -969,7 +359,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6150",
@@ -979,7 +369,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6160",
@@ -989,7 +379,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6105",
@@ -999,7 +389,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6128",
@@ -1009,7 +399,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6165",
@@ -1019,7 +409,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6172",
@@ -1029,7 +419,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6106",
@@ -1039,7 +429,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6120",
@@ -1049,7 +439,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7853",
@@ -1059,7 +449,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7821",
@@ -1069,7 +459,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7827",
@@ -1079,7 +469,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7535",
@@ -1089,7 +479,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7536",
@@ -1099,7 +489,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7540",
@@ -1109,7 +499,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7541",
@@ -1119,7 +509,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7542",
@@ -1129,7 +519,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7546",
@@ -1139,7 +529,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6110",
@@ -1149,7 +539,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6116",
@@ -1159,7 +549,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6119",
@@ -1169,7 +559,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6121",
@@ -1179,7 +569,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6122",
@@ -1189,7 +579,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6124",
@@ -1199,7 +589,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6168",
@@ -1209,7 +599,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6174",
@@ -1219,7 +609,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6184",
@@ -1229,7 +619,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6185",
@@ -1239,7 +629,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6192",
@@ -1249,7 +639,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6194",
@@ -1259,7 +649,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7482",
@@ -1269,7 +659,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7487",
@@ -1279,7 +669,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7490",
@@ -1289,7 +679,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7497",
@@ -1299,7 +689,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7498",
@@ -1309,7 +699,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7502",
@@ -1319,7 +709,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7506",
@@ -1329,7 +719,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7510",
@@ -1339,7 +729,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7512",
@@ -1349,7 +739,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7513",
@@ -1359,7 +749,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7514",
@@ -1369,7 +759,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7515",
@@ -1379,7 +769,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7518",
@@ -1389,7 +779,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7519",
@@ -1399,7 +789,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7520",
@@ -1409,7 +799,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7521",
@@ -1419,7 +809,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7522",
@@ -1429,7 +819,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7523",
@@ -1439,7 +829,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7524",
@@ -1449,7 +839,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7528",
@@ -1459,7 +849,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7529",
@@ -1469,7 +859,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7530",
@@ -1479,7 +869,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7533",
@@ -1489,7 +879,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7534",
@@ -1499,7 +889,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7537",
@@ -1509,7 +899,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7538",
@@ -1519,7 +909,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7539",
@@ -1529,7 +919,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7543",
@@ -1539,7 +929,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7544",
@@ -1549,7 +939,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7545",
@@ -1559,7 +949,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7547",
@@ -1569,7 +959,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7548",
@@ -1579,7 +969,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7549",
@@ -1589,7 +979,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7550",
@@ -1599,7 +989,7 @@
       "description": "Scheduled QMJHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "QMJHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7493",
@@ -1609,7 +999,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7501",
@@ -1619,7 +1009,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7508",
@@ -1629,7 +1019,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7511",
@@ -1639,7 +1029,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6103",
@@ -1649,7 +1039,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6115",
@@ -1659,7 +1049,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6166",
@@ -1669,7 +1059,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6167",
@@ -1679,7 +1069,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6170",
@@ -1689,7 +1079,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6173",
@@ -1699,7 +1089,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6186",
@@ -1709,7 +1099,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6193",
@@ -1719,7 +1109,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6101",
@@ -1729,7 +1119,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6114",
@@ -1739,7 +1129,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6169",
@@ -1749,7 +1139,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6175",
@@ -1759,7 +1149,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6177",
@@ -1769,7 +1159,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6178",
@@ -1779,7 +1169,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6179",
@@ -1789,7 +1179,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6180",
@@ -1799,7 +1189,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6181",
@@ -1809,7 +1199,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6182",
@@ -1819,7 +1209,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6183",
@@ -1829,7 +1219,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6188",
@@ -1839,7 +1229,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6190",
@@ -1849,7 +1239,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6191",
@@ -1859,7 +1249,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7480",
@@ -1869,7 +1259,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7484",
@@ -1879,7 +1269,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7486",
@@ -1889,7 +1279,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7494",
@@ -1899,7 +1289,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7496",
@@ -1909,7 +1299,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7507",
@@ -1919,7 +1309,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6105",
@@ -1929,7 +1319,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6107",
@@ -1939,7 +1329,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7606",
@@ -1949,7 +1339,7 @@
       "description": "Scheduled MLS match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "MLS",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7619",
@@ -1959,7 +1349,7 @@
       "description": "Scheduled MLS match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "MLS",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6118",
@@ -1969,7 +1359,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6130",
@@ -1979,7 +1369,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7481",
@@ -1989,7 +1379,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7504",
@@ -1999,7 +1389,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7784",
@@ -2009,7 +1399,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7795",
@@ -2019,7 +1409,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7805",
@@ -2029,7 +1419,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7807",
@@ -2039,7 +1429,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7808",
@@ -2049,7 +1439,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7815",
@@ -2059,7 +1449,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7819",
@@ -2069,7 +1459,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7825",
@@ -2079,7 +1469,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7826",
@@ -2089,7 +1479,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7834",
@@ -2099,7 +1489,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7842",
@@ -2109,7 +1499,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7845",
@@ -2119,7 +1509,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7781",
@@ -2129,7 +1519,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7790",
@@ -2139,7 +1529,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7791",
@@ -2149,7 +1539,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7793",
@@ -2159,7 +1549,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7806",
@@ -2169,7 +1559,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7810",
@@ -2179,7 +1569,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7814",
@@ -2189,7 +1579,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7816",
@@ -2199,7 +1589,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7818",
@@ -2209,7 +1599,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7820",
@@ -2219,7 +1609,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7823",
@@ -2229,7 +1619,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7824",
@@ -2239,7 +1629,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7828",
@@ -2249,7 +1639,7 @@
       "description": "Scheduled EFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7833",
@@ -2259,7 +1649,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7835",
@@ -2269,7 +1659,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7837",
@@ -2279,7 +1669,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7838",
@@ -2289,7 +1679,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7840",
@@ -2299,7 +1689,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7843",
@@ -2309,7 +1699,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7846",
@@ -2319,7 +1709,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7848",
@@ -2329,7 +1719,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7849",
@@ -2339,7 +1729,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7851",
@@ -2349,7 +1739,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7854",
@@ -2359,7 +1749,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7855",
@@ -2369,7 +1759,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7856",
@@ -2379,7 +1769,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7861",
@@ -2389,7 +1779,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7862",
@@ -2399,7 +1789,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7864",
@@ -2409,7 +1799,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7867",
@@ -2419,7 +1809,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7868",
@@ -2429,7 +1819,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7870",
@@ -2439,7 +1829,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7873",
@@ -2449,7 +1839,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7874",
@@ -2459,7 +1849,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7877",
@@ -2469,7 +1859,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7879",
@@ -2479,7 +1869,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7881",
@@ -2489,7 +1879,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7882",
@@ -2499,7 +1889,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7883",
@@ -2509,7 +1899,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7884",
@@ -2519,7 +1909,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6102",
@@ -2529,7 +1919,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6117",
@@ -2539,7 +1929,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7792",
@@ -2549,7 +1939,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7798",
@@ -2559,7 +1949,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6104",
@@ -2569,7 +1959,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6112",
@@ -2579,7 +1969,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7517",
@@ -2589,7 +1979,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7519",
@@ -2599,7 +1989,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7524",
@@ -2609,7 +1999,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7526",
@@ -2619,7 +2009,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7501",
@@ -2629,7 +2019,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6111",
@@ -2639,7 +2029,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6128",
@@ -2649,7 +2039,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7485",
@@ -2659,7 +2049,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7495",
@@ -2669,7 +2059,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7505",
@@ -2679,7 +2069,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7508",
@@ -2689,7 +2079,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6158",
@@ -2699,7 +2089,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6161",
@@ -2709,7 +2099,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6168",
@@ -2719,7 +2109,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6189",
@@ -2729,7 +2119,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7515",
@@ -2739,7 +2129,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7528",
@@ -2749,7 +2139,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6108",
@@ -2759,7 +2149,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6109",
@@ -2769,7 +2159,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6113",
@@ -2779,7 +2169,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6114",
@@ -2789,7 +2179,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6115",
@@ -2799,7 +2189,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6125",
@@ -2809,7 +2199,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6126",
@@ -2819,7 +2209,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6127",
@@ -2829,7 +2219,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6131",
@@ -2839,7 +2229,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6132",
@@ -2849,7 +2239,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6165",
@@ -2859,7 +2249,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6186",
@@ -2869,7 +2259,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7482",
@@ -2879,7 +2269,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7487",
@@ -2889,7 +2279,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7490",
@@ -2899,7 +2289,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7493",
@@ -2909,7 +2299,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7494",
@@ -2919,7 +2309,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7496",
@@ -2929,7 +2319,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7498",
@@ -2939,7 +2329,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7506",
@@ -2949,7 +2339,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7510",
@@ -2959,7 +2349,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7511",
@@ -2969,7 +2359,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7518",
@@ -2979,7 +2369,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7521",
@@ -2989,7 +2379,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7525",
@@ -2999,7 +2389,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7530",
@@ -3009,7 +2399,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7491",
@@ -3019,7 +2409,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7500",
@@ -3029,7 +2419,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7516",
@@ -3039,7 +2429,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7520",
@@ -3049,7 +2439,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7527",
@@ -3059,7 +2449,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7531",
@@ -3069,7 +2459,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7512",
@@ -3079,7 +2469,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7514",
@@ -3089,7 +2479,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6169",
@@ -3099,7 +2489,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6171",
@@ -3109,7 +2499,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7486",
@@ -3119,7 +2509,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7507",
@@ -3129,7 +2519,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7489",
@@ -3139,7 +2529,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7509",
@@ -3149,7 +2539,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6136",
@@ -3159,7 +2549,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6138",
@@ -3169,7 +2559,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6172",
@@ -3179,7 +2569,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6177",
@@ -3189,7 +2579,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7488",
@@ -3199,7 +2589,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7492",
@@ -3209,7 +2599,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7499",
@@ -3219,7 +2609,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7503",
@@ -3229,7 +2619,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6123",
@@ -3239,7 +2629,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6129",
@@ -3249,7 +2639,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7481",
@@ -3259,7 +2649,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7504",
@@ -3269,7 +2659,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6106",
@@ -3279,7 +2669,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6120",
@@ -3289,7 +2679,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7869",
@@ -3299,7 +2689,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7872",
@@ -3309,7 +2699,7 @@
       "description": "Scheduled EFL2 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL2",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7785",
@@ -3319,7 +2709,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7788",
@@ -3329,7 +2719,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7789",
@@ -3339,7 +2729,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7796",
@@ -3349,7 +2739,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7797",
@@ -3359,7 +2749,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7782",
@@ -3369,7 +2759,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7794",
@@ -3379,7 +2769,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6102",
@@ -3389,7 +2779,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6121",
@@ -3399,7 +2789,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6134",
@@ -3409,7 +2799,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6135",
@@ -3419,7 +2809,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6137",
@@ -3429,7 +2819,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6139",
@@ -3439,7 +2829,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6140",
@@ -3449,7 +2839,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6144",
@@ -3459,7 +2849,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6145",
@@ -3469,7 +2859,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6146",
@@ -3479,7 +2869,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6147",
@@ -3489,7 +2879,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6152",
@@ -3499,7 +2889,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6155",
@@ -3509,7 +2899,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6156",
@@ -3519,7 +2909,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6159",
@@ -3529,7 +2919,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6162",
@@ -3539,7 +2929,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6163",
@@ -3549,7 +2939,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6164",
@@ -3559,7 +2949,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7485",
@@ -3569,7 +2959,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7505",
@@ -3579,7 +2969,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7480",
@@ -3589,7 +2979,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7484",
@@ -3599,7 +2989,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6167",
@@ -3609,7 +2999,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6194",
@@ -3619,7 +3009,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7491",
@@ -3629,7 +3019,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7495",
@@ -3639,7 +3029,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7500",
@@ -3649,7 +3039,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6175",
@@ -3659,7 +3049,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6192",
@@ -3669,7 +3059,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6179",
@@ -3679,7 +3069,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6188",
@@ -3689,7 +3079,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6133",
@@ -3699,7 +3089,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6157",
@@ -3709,7 +3099,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7489",
@@ -3719,7 +3109,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7509",
@@ -3729,7 +3119,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6141",
@@ -3739,7 +3129,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6142",
@@ -3749,7 +3139,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6149",
@@ -3759,7 +3149,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6151",
@@ -3769,7 +3159,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6109",
@@ -3779,7 +3169,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6110",
@@ -3789,7 +3179,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6126",
@@ -3799,7 +3189,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6132",
@@ -3809,7 +3199,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7490",
@@ -3819,7 +3209,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7502",
@@ -3829,7 +3219,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6103",
@@ -3839,7 +3229,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6113",
@@ -3849,7 +3239,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6170",
@@ -3859,7 +3249,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6180",
@@ -3869,7 +3259,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6190",
@@ -3879,7 +3269,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6193",
@@ -3889,7 +3279,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7523",
@@ -3899,7 +3289,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7526",
@@ -3909,7 +3299,7 @@
       "description": "Scheduled OHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "OHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6101",
@@ -3919,7 +3309,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6111",
@@ -3929,7 +3319,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6116",
@@ -3939,7 +3329,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6117",
@@ -3949,7 +3339,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6118",
@@ -3959,7 +3349,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6119",
@@ -3969,7 +3359,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6165",
@@ -3979,7 +3369,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6183",
@@ -3989,7 +3379,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6185",
@@ -3999,7 +3389,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6191",
@@ -4009,7 +3399,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6107",
@@ -4019,7 +3409,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6124",
@@ -4029,7 +3419,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6166",
@@ -4039,7 +3429,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6173",
@@ -4049,7 +3439,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6174",
@@ -4059,7 +3449,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6181",
@@ -4069,7 +3459,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7488",
@@ -4079,7 +3469,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7492",
@@ -4089,7 +3479,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7499",
@@ -4099,7 +3489,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7503",
@@ -4109,7 +3499,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6143",
@@ -4119,7 +3509,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6153",
@@ -4129,7 +3519,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6176",
@@ -4139,7 +3529,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6178",
@@ -4149,7 +3539,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6127",
@@ -4159,7 +3549,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6131",
@@ -4169,7 +3559,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7783",
@@ -4179,7 +3569,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7787",
@@ -4189,7 +3579,7 @@
       "description": "Scheduled EPL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EPL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6108",
@@ -4199,7 +3589,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6112",
@@ -4209,7 +3599,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6121",
@@ -4219,7 +3609,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6125",
@@ -4229,7 +3619,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6168",
@@ -4239,7 +3629,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6170",
@@ -4249,7 +3639,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6184",
@@ -4259,7 +3649,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6186",
@@ -4269,7 +3659,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6187",
@@ -4279,7 +3669,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6190",
@@ -4289,7 +3679,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7501",
@@ -4299,7 +3689,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7510",
@@ -4309,7 +3699,7 @@
       "description": "Scheduled AHL hockey game. Three-hour EPG window is estimated. The IPTV stream has not been verified.",
       "category": "Sports / Hockey",
       "league": "AHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6167",
@@ -4319,7 +3709,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6169",
@@ -4329,7 +3719,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6180",
@@ -4339,7 +3729,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6189",
@@ -4349,7 +3739,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6179",
@@ -4359,7 +3749,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6181",
@@ -4369,7 +3759,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6182",
@@ -4379,7 +3769,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6183",
@@ -4389,7 +3779,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6188",
@@ -4399,7 +3789,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6191",
@@ -4409,7 +3799,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6148",
@@ -4419,7 +3809,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6154",
@@ -4429,7 +3819,7 @@
       "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / American football",
       "league": "NFL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6128",
@@ -4439,7 +3829,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6129",
@@ -4449,7 +3839,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6105",
@@ -4459,7 +3849,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6130",
@@ -4469,7 +3859,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6176",
@@ -4479,7 +3869,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6177",
@@ -4489,7 +3879,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6172",
@@ -4499,7 +3889,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6178",
@@ -4509,7 +3899,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7843",
@@ -4519,7 +3909,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.7846",
@@ -4529,7 +3919,7 @@
       "description": "Scheduled EFL1 match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Soccer",
       "league": "EFL1",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6102",
@@ -4539,7 +3929,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6103",
@@ -4549,7 +3939,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6108",
@@ -4559,7 +3949,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6110",
@@ -4569,7 +3959,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6115",
@@ -4579,7 +3969,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6117",
@@ -4589,7 +3979,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6118",
@@ -4599,7 +3989,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6119",
@@ -4609,7 +3999,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6122",
@@ -4619,7 +4009,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6125",
@@ -4629,7 +4019,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6126",
@@ -4639,7 +4029,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6127",
@@ -4649,7 +4039,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6192",
@@ -4659,7 +4049,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6194",
@@ -4669,7 +4059,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6104",
@@ -4679,7 +4069,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6109",
@@ -4689,7 +4079,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6113",
@@ -4699,7 +4089,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6114",
@@ -4709,7 +4099,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6116",
@@ -4719,7 +4109,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6132",
@@ -4729,7 +4119,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6173",
@@ -4739,7 +4129,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6185",
@@ -4749,7 +4139,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6101",
@@ -4759,7 +4149,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6130",
@@ -4769,7 +4159,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6123",
@@ -4779,7 +4169,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6124",
@@ -4789,7 +4179,7 @@
       "description": "Scheduled NHL match. Game length is estimated; streaming availability and actual end time are not verified.",
       "category": "Sports / Hockey",
       "league": "NHL",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6171",
@@ -4799,7 +4189,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6174",
@@ -4809,7 +4199,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6165",
@@ -4819,7 +4209,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6168",
@@ -4829,7 +4219,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6170",
@@ -4839,7 +4229,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6173",
@@ -4849,7 +4239,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6186",
@@ -4859,7 +4249,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6194",
@@ -4869,7 +4259,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6166",
@@ -4879,7 +4269,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6167",
@@ -4889,7 +4279,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6169",
@@ -4899,7 +4289,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6175",
@@ -4909,7 +4299,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6180",
@@ -4919,7 +4309,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6184",
@@ -4929,7 +4319,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6187",
@@ -4939,7 +4329,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6189",
@@ -4949,7 +4339,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6191",
@@ -4959,7 +4349,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6193",
@@ -4969,7 +4359,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6179",
@@ -4979,7 +4369,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6181",
@@ -4989,7 +4379,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6182",
@@ -4999,7 +4389,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6183",
@@ -5009,7 +4399,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6185",
@@ -5019,7 +4409,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6192",
@@ -5029,7 +4419,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6176",
@@ -5039,7 +4429,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6188",
@@ -5049,7 +4439,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6171",
@@ -5059,7 +4449,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6172",
@@ -5069,7 +4459,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6177",
@@ -5079,7 +4469,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6190",
@@ -5089,7 +4479,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6174",
@@ -5099,7 +4489,7 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
     },
     {
       "channel": "stalker.6178",
@@ -5109,7 +4499,67 @@
       "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
       "category": "Sports / Basketball",
       "league": "NBA",
-      "verified_at": 1797457746
+      "verified_at": 1797532213
+    },
+    {
+      "channel": "stalker.6145",
+      "start": 1798161300,
+      "stop": 1798175700,
+      "title": "Houston Texans @ Philadelphia Eagles",
+      "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
+      "category": "Sports / American football",
+      "league": "NFL",
+      "verified_at": 1797532213
+    },
+    {
+      "channel": "stalker.6158",
+      "start": 1798161300,
+      "stop": 1798175700,
+      "title": "Houston Texans @ Philadelphia Eagles",
+      "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
+      "category": "Sports / American football",
+      "league": "NFL",
+      "verified_at": 1797532213
+    },
+    {
+      "channel": "stalker.6184",
+      "start": 1798218000,
+      "stop": 1798228800,
+      "title": "San Antonio Spurs @ New York Knicks",
+      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
+      "category": "Sports / Basketball",
+      "league": "NBA",
+      "verified_at": 1797532213
+    },
+    {
+      "channel": "stalker.6191",
+      "start": 1798218000,
+      "stop": 1798228800,
+      "title": "San Antonio Spurs @ New York Knicks",
+      "description": "Scheduled NBA tipoff. Game window is estimated at three hours; actual end time and channel stream availability are not confirmed.",
+      "category": "Sports / Basketball",
+      "league": "NBA",
+      "verified_at": 1797532213
+    },
+    {
+      "channel": "stalker.6138",
+      "start": 1798221600,
+      "stop": 1798236000,
+      "title": "Green Bay Packers @ Chicago Bears",
+      "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
+      "category": "Sports / American football",
+      "league": "NFL",
+      "verified_at": 1797532213
+    },
+    {
+      "channel": "stalker.6144",
+      "start": 1798221600,
+      "stop": 1798236000,
+      "title": "Green Bay Packers @ Chicago Bears",
+      "description": "Scheduled NFL match. Game length is estimated; streaming availability and actual end time are not verified.",
+      "category": "Sports / American football",
+      "league": "NFL",
+      "verified_at": 1797532213
     }
   ]
 }

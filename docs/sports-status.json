@@ -1,11 +1,11 @@
 {
-  "generated_at": 1797457755,
+  "generated_at": 1797532224,
   "source": "nba.com",
   "team_channels": 30,
-  "programmes": 511,
+  "programmes": 456,
   "channels_with_games": 235,
   "team_logos": 313,
-  "nba_programmes": 140,
+  "nba_programmes": 116,
   "leagues": [
     {
       "league": "NBA",
@@ -22,7 +22,7 @@
       "team_channels": 32,
       "matched_teams": 32,
       "with_logos": 32,
-      "programmes": 32,
+      "programmes": 36,
       "source": "espn",
       "error": null,
       "unmatched_channels": []
@@ -32,7 +32,7 @@
       "team_channels": 32,
       "matched_teams": 32,
       "with_logos": 32,
-      "programmes": 108,
+      "programmes": 100,
       "source": "espn",
       "error": null,
       "unmatched_channels": []
@@ -235,7 +235,7 @@
       "channels": 32,
       "matched": 31,
       "with_logos": 31,
-      "programmes": 79,
+      "programmes": 64,
       "error": null,
       "unmatched_channels": [
         "AHL | BRIDGEPORT ISLANDERS"
@@ -280,7 +280,7 @@
       "channels": 20,
       "matched": 20,
       "with_logos": 20,
-      "programmes": 46,
+      "programmes": 40,
       "error": null,
       "unmatched_channels": []
     },
@@ -289,7 +289,7 @@
       "channels": 19,
       "matched": 18,
       "with_logos": 18,
-      "programmes": 32,
+      "programmes": 26,
       "error": null,
       "unmatched_channels": [
         "QMJHL | ACADIE-BATHURST TITAN"
@@ -317,7 +317,7 @@
     }
   ],
   "cache": {
-    "fresh": 511,
+    "fresh": 456,
     "reused": 0,
     "rejected": 0,
     "failed_leagues": []
