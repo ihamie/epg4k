@@ -1,12 +1,12 @@
 # EPG quality report
 
-**Generated:** 2026-12-17 18:30 UTC
+**Generated:** 2026-12-18 18:12 UTC
 
 | Metric | Current |
 |---|---:|
 | Playlist channels | 5,841 |
 | Distinct XMLTV IDs | 5,800 |
-| Channels with guide listings | 1,348 (23.1%) |
+| Channels with guide listings | 1,346 (23%) |
 | Channels with logos | 924 (15.8%) |
 | Reused IDs / potential aliases | 37 groups |
 | Conflicting source-ID groups for review | 0 |
@@ -42,18 +42,18 @@ Low coverage does not imply a usable public EPG exists; 24/7 loops, generic even
 
 | League | Team channels | Matched | Logos | Programmes | Source health |
 |---|---:|---:|---:|---:|---|
-| NBA | 30 | 30 | 30 | 116 | OK |
-| NFL | 32 | 32 | 32 | 36 | OK |
-| NHL | 32 | 32 | 32 | 100 | OK |
+| NBA | 30 | 30 | 30 | 120 | OK |
+| NFL | 32 | 32 | 32 | 38 | OK |
+| NHL | 32 | 32 | 32 | 84 | OK |
 | MLB | 30 | 30 | 30 | 0 | OK |
 | MLS | 30 | 30 | 30 | 2 | OK |
-| EPL | 20 | 17 | 20 | 17 | OK |
-| EFL | 24 | 18 | 24 | 18 | OK |
-| EFL1 | 24 | 17 | 24 | 19 | OK |
-| EFL2 | 24 | 18 | 22 | 18 | OK |
+| EPL | 20 | 17 | 20 | 27 | OK |
+| EFL | 24 | 18 | 24 | 36 | OK |
+| EFL1 | 24 | 17 | 24 | 36 | OK |
+| EFL2 | 24 | 18 | 22 | 34 | OK |
 | AHL | 32 | 31 | 31 | 64 | OK |
-| OHL | 20 | 20 | 20 | 40 | OK |
-| QMJHL | 19 | 18 | 18 | 26 | OK |
+| OHL | 20 | 20 | 20 | 32 | OK |
+| QMJHL | 19 | 18 | 18 | 18 | OK |
 
 ## Duplicated XMLTV IDs requiring review
 
