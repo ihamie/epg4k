@@ -1,12 +1,12 @@
 {
-  "generated_at": 1797617524,
+  "generated_at": 1797702099,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1346,
+  "channels_with_epg": 1322,
   "channels_with_logos": 924,
-  "epg_percent": 23,
+  "epg_percent": 22.6,
   "logo_percent": 15.8,
-  "net_change_epg": -2,
+  "net_change_epg": -24,
   "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
@@ -203,10 +203,10 @@
     {
       "group": "SPORTS | AHL OHL QMJHL WHL",
       "total": 92,
-      "epg": 69,
+      "epg": 47,
       "logos": 69,
       "mapped": 0,
-      "pct": 75,
+      "pct": 51.1,
       "logo_pct": 75
     },
     {
@@ -554,10 +554,10 @@
     {
       "group": "SPORTS | MLS",
       "total": 30,
-      "epg": 2,
+      "epg": 0,
       "logos": 30,
       "mapped": 0,
-      "pct": 6.7,
+      "pct": 0,
       "logo_pct": 100
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 120,
+      "programmes": 110,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 38,
+      "programmes": 42,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 84,
+      "programmes": 90,
       "error": null
     },
     {
@@ -815,7 +815,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 2,
+      "programmes": 0,
       "error": null
     },
     {
@@ -823,7 +823,7 @@
       "channels": 20,
       "matched": 17,
       "logos": 20,
-      "programmes": 27,
+      "programmes": 26,
       "error": null
     },
     {
@@ -831,7 +831,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 24,
-      "programmes": 36,
+      "programmes": 18,
       "error": null
     },
     {
@@ -839,7 +839,7 @@
       "channels": 24,
       "matched": 17,
       "logos": 24,
-      "programmes": 36,
+      "programmes": 19,
       "error": null
     },
     {
@@ -847,7 +847,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 22,
-      "programmes": 34,
+      "programmes": 20,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 64,
+      "programmes": 44,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 32,
+      "programmes": 18,
       "error": null
     },
     {
@@ -871,7 +871,7 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 18,
+      "programmes": 0,
       "error": null
     }
   ],
