@@ -1,12 +1,12 @@
 {
-  "generated_at": 1797889432,
+  "generated_at": 1797969432,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1328,
+  "channels_with_epg": 1339,
   "channels_with_logos": 924,
-  "epg_percent": 22.7,
+  "epg_percent": 22.9,
   "logo_percent": 15.8,
-  "net_change_epg": 22,
+  "net_change_epg": 11,
   "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
@@ -203,10 +203,10 @@
     {
       "group": "SPORTS | AHL OHL QMJHL WHL",
       "total": 92,
-      "epg": 53,
+      "epg": 62,
       "logos": 69,
       "mapped": 0,
-      "pct": 57.6,
+      "pct": 67.4,
       "logo_pct": 75
     },
     {
@@ -383,10 +383,10 @@
     {
       "group": "ITALIAN",
       "total": 49,
-      "epg": 33,
+      "epg": 34,
       "logos": 37,
       "mapped": 34,
-      "pct": 67.3,
+      "pct": 69.4,
       "logo_pct": 75.5
     },
     {
@@ -743,10 +743,10 @@
     {
       "group": "FILIPINO",
       "total": 11,
-      "epg": 0,
+      "epg": 1,
       "logos": 0,
       "mapped": 2,
-      "pct": 0,
+      "pct": 9.1,
       "logo_pct": 0
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 114,
+      "programmes": 112,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 34,
+      "programmes": 32,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 80,
+      "programmes": 94,
       "error": null
     },
     {
@@ -823,7 +823,7 @@
       "channels": 20,
       "matched": 17,
       "logos": 20,
-      "programmes": 24,
+      "programmes": 31,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 30,
+      "programmes": 41,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 8,
+      "programmes": 14,
       "error": null
     },
     {
@@ -871,15 +871,11 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 18,
+      "programmes": 22,
       "error": null
     }
   ],
   "source_failures": [
-    {
-      "id": "PH2",
-      "error": "Source has no current programmes"
-    },
     {
       "id": "PK1",
       "error": "Source HTTP 404"
