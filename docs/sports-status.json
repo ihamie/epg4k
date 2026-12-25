@@ -1,11 +1,11 @@
 {
-  "generated_at": 1798140897,
+  "generated_at": 1798226527,
   "source": "nba.com",
   "team_channels": 30,
-  "programmes": 588,
-  "channels_with_games": 233,
+  "programmes": 636,
+  "channels_with_games": 231,
   "team_logos": 313,
-  "nba_programmes": 106,
+  "nba_programmes": 120,
   "leagues": [
     {
       "league": "NBA",
@@ -22,7 +22,7 @@
       "team_channels": 32,
       "matched_teams": 32,
       "with_logos": 32,
-      "programmes": 34,
+      "programmes": 32,
       "source": "espn",
       "error": null,
       "unmatched_channels": []
@@ -32,7 +32,7 @@
       "team_channels": 32,
       "matched_teams": 32,
       "with_logos": 32,
-      "programmes": 100,
+      "programmes": 110,
       "source": "espn",
       "error": null,
       "unmatched_channels": []
@@ -63,7 +63,7 @@
       "team_channels": 20,
       "matched_teams": 17,
       "with_logos": 20,
-      "programmes": 34,
+      "programmes": 47,
       "source": "espn",
       "error": null,
       "unmatched_channels": [
@@ -144,7 +144,7 @@
       "team_channels": 24,
       "matched_teams": 17,
       "with_logos": 24,
-      "programmes": 46,
+      "programmes": 51,
       "source": "espn",
       "error": null,
       "unmatched_channels": [
@@ -189,7 +189,7 @@
       "team_channels": 24,
       "matched_teams": 18,
       "with_logos": 22,
-      "programmes": 52,
+      "programmes": 54,
       "source": "espn",
       "error": null,
       "unmatched_channels": [
@@ -235,7 +235,7 @@
       "channels": 32,
       "matched": 31,
       "with_logos": 31,
-      "programmes": 72,
+      "programmes": 76,
       "error": null,
       "unmatched_channels": [
         "AHL | BRIDGEPORT ISLANDERS"
@@ -280,7 +280,7 @@
       "channels": 20,
       "matched": 20,
       "with_logos": 20,
-      "programmes": 40,
+      "programmes": 42,
       "error": null,
       "unmatched_channels": []
     },
@@ -317,7 +317,7 @@
     }
   ],
   "cache": {
-    "fresh": 588,
+    "fresh": 636,
     "reused": 0,
     "rejected": 0,
     "failed_leagues": []
