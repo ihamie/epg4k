@@ -1,13 +1,13 @@
 {
-  "generated_at": 1798396237,
+  "generated_at": 1798500343,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
   "channels_with_epg": 1343,
-  "channels_with_logos": 924,
+  "channels_with_logos": 925,
   "epg_percent": 23,
   "logo_percent": 15.8,
-  "net_change_epg": 3,
-  "net_change_logos": 0,
+  "net_change_epg": 0,
+  "net_change_logos": 1,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
   "groups": [
@@ -42,10 +42,10 @@
       "group": "ENGLISH USA LOCALS",
       "total": 230,
       "epg": 221,
-      "logos": 6,
+      "logos": 7,
       "mapped": 221,
       "pct": 96.1,
-      "logo_pct": 2.6
+      "logo_pct": 3
     },
     {
       "group": "LATINO",
@@ -383,10 +383,10 @@
     {
       "group": "ITALIAN",
       "total": 49,
-      "epg": 34,
+      "epg": 33,
       "logos": 37,
       "mapped": 34,
-      "pct": 69.4,
+      "pct": 67.3,
       "logo_pct": 75.5
     },
     {
@@ -509,10 +509,10 @@
     {
       "group": "SPORTS | NFL",
       "total": 33,
-      "epg": 30,
+      "epg": 32,
       "logos": 33,
       "mapped": 0,
-      "pct": 90.9,
+      "pct": 97,
       "logo_pct": 100
     },
     {
@@ -743,10 +743,10 @@
     {
       "group": "FILIPINO",
       "total": 11,
-      "epg": 1,
+      "epg": 0,
       "logos": 0,
       "mapped": 2,
-      "pct": 9.1,
+      "pct": 0,
       "logo_pct": 0
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 128,
+      "programmes": 116,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 50,
+      "programmes": 34,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 124,
+      "programmes": 122,
       "error": null
     },
     {
@@ -823,7 +823,7 @@
       "channels": 20,
       "matched": 17,
       "logos": 20,
-      "programmes": 36,
+      "programmes": 43,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 121,
+      "programmes": 101,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 70,
+      "programmes": 68,
       "error": null
     },
     {
@@ -871,11 +871,15 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 72,
+      "programmes": 74,
       "error": null
     }
   ],
   "source_failures": [
+    {
+      "id": "PH2",
+      "error": "Source has no current programmes"
+    },
     {
       "id": "PK1",
       "error": "Source HTTP 404"
