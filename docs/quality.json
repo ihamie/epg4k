@@ -1,13 +1,13 @@
 {
-  "generated_at": 1798500343,
+  "generated_at": 1798577469,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
-  "channels_with_epg": 1343,
+  "channels_with_epg": 1345,
   "channels_with_logos": 925,
   "epg_percent": 23,
   "logo_percent": 15.8,
-  "net_change_epg": 0,
-  "net_change_logos": 1,
+  "net_change_epg": 2,
+  "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
   "groups": [
@@ -77,10 +77,10 @@
     {
       "group": "ARABIC",
       "total": 153,
-      "epg": 43,
+      "epg": 44,
       "logos": 0,
       "mapped": 50,
-      "pct": 28.1,
+      "pct": 28.8,
       "logo_pct": 0
     },
     {
@@ -383,10 +383,10 @@
     {
       "group": "ITALIAN",
       "total": 49,
-      "epg": 33,
+      "epg": 34,
       "logos": 37,
       "mapped": 34,
-      "pct": 67.3,
+      "pct": 69.4,
       "logo_pct": 75.5
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 116,
+      "programmes": 126,
       "error": null
     },
     {
@@ -791,7 +791,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 34,
+      "programmes": 32,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 122,
+      "programmes": 128,
       "error": null
     },
     {
@@ -823,7 +823,7 @@
       "channels": 20,
       "matched": 17,
       "logos": 20,
-      "programmes": 43,
+      "programmes": 49,
       "error": null
     },
     {
@@ -831,7 +831,7 @@
       "channels": 24,
       "matched": 18,
       "logos": 24,
-      "programmes": 36,
+      "programmes": 34,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 101,
+      "programmes": 99,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 68,
+      "programmes": 62,
       "error": null
     },
     {
@@ -871,7 +871,7 @@
       "channels": 19,
       "matched": 18,
       "logos": 18,
-      "programmes": 74,
+      "programmes": 56,
       "error": null
     }
   ],
