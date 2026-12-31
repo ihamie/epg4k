@@ -207,6 +207,96 @@
     "method": "exact"
   },
   {
+    "id": "55",
+    "name": "ZEE NEWS",
+    "group": "HINDI NEWS",
+    "output_id": "zeenews.in",
+    "source": "IN1",
+    "source_id": "Zee.News.in",
+    "method": "exact"
+  },
+  {
+    "id": "5590",
+    "name": "STAR VIJAY HD IN",
+    "group": "TAMIL",
+    "output_id": "starvijay.in",
+    "source": "IN1",
+    "source_id": "Star.Vijay.HD.in",
+    "method": "exact"
+  },
+  {
+    "id": "5621",
+    "name": "SONY VIZHA 4K",
+    "group": "TAMIL",
+    "output_id": "stalker.5621",
+    "source": "IN1",
+    "source_id": "Sony.Vizha.in",
+    "method": "exact"
+  },
+  {
+    "id": "5593",
+    "name": "STAR VIJAY SUPER INDIA",
+    "group": "TAMIL",
+    "output_id": "vijaysuper.in",
+    "source": "IN1",
+    "source_id": "Vijay.Super.HD.in",
+    "method": "exact"
+  },
+  {
+    "id": "462",
+    "name": "MAA MUSIC",
+    "group": "TELUGU",
+    "output_id": "stalker.462",
+    "source": "IN1",
+    "source_id": "Maa.Music.in",
+    "method": "exact"
+  },
+  {
+    "id": "480",
+    "name": "MAA MOVIES",
+    "group": "TELUGU",
+    "output_id": "stalker.480",
+    "source": "IN1",
+    "source_id": "Maa.Movies.HD.in",
+    "method": "exact"
+  },
+  {
+    "id": "481",
+    "name": "MAA GOLD",
+    "group": "TELUGU",
+    "output_id": "stalker.481",
+    "source": "IN1",
+    "source_id": "Maa.Gold.in",
+    "method": "exact"
+  },
+  {
+    "id": "5508",
+    "name": "ODIA: NEWS18 ODIA",
+    "group": "ODIA",
+    "output_id": "news18odia.in",
+    "source": "IN1",
+    "source_id": "News18.Odia.in",
+    "method": "exact"
+  },
+  {
+    "id": "518",
+    "name": "AMRITA TV",
+    "group": "MALAYALAM",
+    "output_id": "stalker.518",
+    "source": "IN1",
+    "source_id": "Amrita.TV.in",
+    "method": "exact"
+  },
+  {
+    "id": "2177",
+    "name": "FOOD FOOD INDIA",
+    "group": "HINDI",
+    "output_id": "foodfood.in",
+    "source": "IN1",
+    "source_id": "Food.Food.in",
+    "method": "exact"
+  },
+  {
     "id": "2013",
     "name": "MUSIC INDIA",
     "group": "HINDI MUSIC",
@@ -252,12 +342,21 @@
     "method": "exact"
   },
   {
-    "id": "1919",
-    "name": "MN PLUS HD",
+    "id": "803",
+    "name": "STAR MOVIES",
     "group": "ENGLISH PREMIUM MOVIES",
-    "output_id": "mnplushd.in",
-    "source": "IN4",
-    "source_id": "MN+.HD.in",
+    "output_id": "starmovieshd.in",
+    "source": "IN1",
+    "source_id": "Star.Movies.HD.in",
+    "method": "exact"
+  },
+  {
+    "id": "804",
+    "name": "STAR MOVIES SELECT",
+    "group": "ENGLISH PREMIUM MOVIES",
+    "output_id": "starmoviesselecthd.in",
+    "source": "IN1",
+    "source_id": "Star.Movies.Select.HD.in",
     "method": "exact"
   }
 ]

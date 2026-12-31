@@ -1,12 +1,12 @@
 {
-  "generated_at": 1798661921,
+  "generated_at": 1798749347,
   "channels": 5841,
   "unique_xmltv_ids": 5800,
   "channels_with_epg": 1346,
   "channels_with_logos": 925,
   "epg_percent": 23,
   "logo_percent": 15.8,
-  "net_change_epg": 1,
+  "net_change_epg": 0,
   "net_change_logos": 0,
   "duplicate_id_groups": 37,
   "conflicting_source_id_groups": 0,
@@ -95,10 +95,10 @@
     {
       "group": "SPORTS",
       "total": 139,
-      "epg": 60,
+      "epg": 58,
       "logos": 74,
       "mapped": 60,
-      "pct": 43.2,
+      "pct": 41.7,
       "logo_pct": 53.2
     },
     {
@@ -113,10 +113,10 @@
     {
       "group": "PUNJABI",
       "total": 126,
-      "epg": 15,
+      "epg": 14,
       "logos": 8,
       "mapped": 17,
-      "pct": 11.9,
+      "pct": 11.1,
       "logo_pct": 6.3
     },
     {
@@ -140,10 +140,10 @@
     {
       "group": "ENGLISH PREMIUM MOVIES",
       "total": 117,
-      "epg": 61,
+      "epg": 62,
       "logos": 65,
-      "mapped": 60,
-      "pct": 52.1,
+      "mapped": 61,
+      "pct": 53,
       "logo_pct": 55.6
     },
     {
@@ -250,7 +250,7 @@
       "total": 68,
       "epg": 37,
       "logos": 25,
-      "mapped": 38,
+      "mapped": 39,
       "pct": 54.4,
       "logo_pct": 36.8
     },
@@ -302,10 +302,10 @@
     {
       "group": "TAMIL",
       "total": 58,
-      "epg": 22,
+      "epg": 26,
       "logos": 18,
-      "mapped": 21,
-      "pct": 37.9,
+      "mapped": 24,
+      "pct": 44.8,
       "logo_pct": 31
     },
     {
@@ -338,10 +338,10 @@
     {
       "group": "HINDI NEWS",
       "total": 50,
-      "epg": 36,
+      "epg": 34,
       "logos": 26,
-      "mapped": 36,
-      "pct": 72,
+      "mapped": 37,
+      "pct": 68,
       "logo_pct": 52
     },
     {
@@ -455,10 +455,10 @@
     {
       "group": "TELUGU",
       "total": 36,
-      "epg": 17,
+      "epg": 18,
       "logos": 2,
-      "mapped": 17,
-      "pct": 47.2,
+      "mapped": 20,
+      "pct": 50,
       "logo_pct": 5.6
     },
     {
@@ -491,10 +491,10 @@
     {
       "group": "SPORTS | CRICKET",
       "total": 34,
-      "epg": 6,
+      "epg": 5,
       "logos": 10,
       "mapped": 0,
-      "pct": 17.6,
+      "pct": 14.7,
       "logo_pct": 29.4
     },
     {
@@ -536,10 +536,10 @@
     {
       "group": "MALAYALAM",
       "total": 30,
-      "epg": 15,
+      "epg": 16,
       "logos": 1,
-      "mapped": 15,
-      "pct": 50,
+      "mapped": 16,
+      "pct": 53.3,
       "logo_pct": 3.3
     },
     {
@@ -590,10 +590,10 @@
     {
       "group": "MARATHI",
       "total": 25,
-      "epg": 16,
+      "epg": 15,
       "logos": 4,
       "mapped": 16,
-      "pct": 64,
+      "pct": 60,
       "logo_pct": 16
     },
     {
@@ -626,10 +626,10 @@
     {
       "group": "ODIA",
       "total": 21,
-      "epg": 15,
+      "epg": 16,
       "logos": 8,
-      "mapped": 16,
-      "pct": 71.4,
+      "mapped": 17,
+      "pct": 76.2,
       "logo_pct": 38.1
     },
     {
@@ -743,10 +743,10 @@
     {
       "group": "FILIPINO",
       "total": 11,
-      "epg": 1,
+      "epg": 0,
       "logos": 0,
       "mapped": 2,
-      "pct": 9.1,
+      "pct": 0,
       "logo_pct": 0
     },
     {
@@ -783,7 +783,7 @@
       "channels": 30,
       "matched": 30,
       "logos": 30,
-      "programmes": 118,
+      "programmes": 128,
       "error": null
     },
     {
@@ -799,7 +799,7 @@
       "channels": 32,
       "matched": 32,
       "logos": 32,
-      "programmes": 114,
+      "programmes": 124,
       "error": null
     },
     {
@@ -823,7 +823,7 @@
       "channels": 20,
       "matched": 17,
       "logos": 20,
-      "programmes": 46,
+      "programmes": 34,
       "error": null
     },
     {
@@ -855,7 +855,7 @@
       "channels": 32,
       "matched": 31,
       "logos": 31,
-      "programmes": 97,
+      "programmes": 84,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
       "channels": 20,
       "matched": 20,
       "logos": 20,
-      "programmes": 62,
+      "programmes": 60,
       "error": null
     },
     {
@@ -876,6 +876,10 @@
     }
   ],
   "source_failures": [
+    {
+      "id": "PH2",
+      "error": "Source has no current programmes"
+    },
     {
       "id": "PK1",
       "error": "Source HTTP 404"
