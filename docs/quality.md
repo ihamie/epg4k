@@ -1,12 +1,12 @@
 # EPG quality report
 
-**Generated:** 2026-12-31 20:35 UTC
+**Generated:** 2027-01-01 20:55 UTC
 
 | Metric | Current |
 |---|---:|
 | Playlist channels | 5,841 |
 | Distinct XMLTV IDs | 5,800 |
-| Channels with guide listings | 1,346 (23%) |
+| Channels with guide listings | 1,309 (22.4%) |
 | Channels with logos | 925 (15.8%) |
 | Reused IDs / potential aliases | 37 groups |
 | Conflicting source-ID groups for review | 0 |
@@ -29,6 +29,7 @@ Low coverage does not imply a usable public EPG exists; 24/7 loops, generic even
 | SPORTS   NCAAB NCAAF | 100 | 0 (0%) | 0 (0%) |
 | SPORTS | 139 | 58 (41.7%) | 74 (53.2%) |
 | BANGLA/BENGALI | 97 | 16 (16.5%) | 3 (3.1%) |
+| SPORTS   EPL EFL | 106 | 35 (33%) | 90 (84.9%) |
 | SPANISH | 72 | 10 (13.9%) | 1 (1.4%) |
 | URDU | 62 | 2 (3.2%) | 13 (21%) |
 | ENGLISH PREMIUM MOVIES | 117 | 62 (53%) | 65 (55.6%) |
@@ -36,24 +37,23 @@ Low coverage does not imply a usable public EPG exists; 24/7 loops, generic even
 | HINDI PREMIUM MOVIES | 72 | 20 (27.8%) | 17 (23.6%) |
 | PUNJABI PREMIUM MOVIES | 44 | 3 (6.8%) | 3 (6.8%) |
 | CHINESE | 46 | 8 (17.4%) | 0 (0%) |
-| HINDI RELIGIOUS | 51 | 14 (27.5%) | 2 (3.9%) |
 
 ## Team sports
 
 | League | Team channels | Matched | Logos | Programmes | Source health |
 |---|---:|---:|---:|---:|---|
 | NBA | 30 | 30 | 30 | 128 | OK |
-| NFL | 32 | 32 | 32 | 32 | OK |
+| NFL | 32 | 32 | 32 | 30 | OK |
 | NHL | 32 | 32 | 32 | 124 | OK |
 | MLB | 30 | 30 | 30 | 0 | OK |
 | MLS | 30 | 30 | 30 | 0 | OK |
 | EPL | 20 | 17 | 20 | 34 | OK |
-| EFL | 24 | 18 | 24 | 18 | OK |
-| EFL1 | 24 | 17 | 24 | 17 | OK |
-| EFL2 | 24 | 18 | 22 | 18 | OK |
-| AHL | 32 | 31 | 31 | 84 | OK |
-| OHL | 20 | 20 | 20 | 60 | OK |
-| QMJHL | 19 | 18 | 18 | 52 | OK |
+| EFL | 24 | 18 | 24 | 0 | OK |
+| EFL1 | 24 | 17 | 24 | 11 | OK |
+| EFL2 | 24 | 18 | 22 | 9 | OK |
+| AHL | 32 | 31 | 31 | 93 | OK |
+| OHL | 20 | 20 | 20 | 62 | OK |
+| QMJHL | 19 | 18 | 18 | 44 | OK |
 
 ## Duplicated XMLTV IDs requiring review
 
